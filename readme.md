@@ -1,3 +1,3 @@
 # Documentation
 
-Read everything you need to know
+Read everything you need to know.
